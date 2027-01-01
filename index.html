@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Paste a message and see whether it looks like a scam. It stays on your phone.">
+  <title>Check a message - Scam checker</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <header class="app-bar">
+    <a class="app-name" href="index.html">Scam checker</a>
+    <span class="breadcrumb">Beta. Check a message before you act on it</span>
+  </header>
+  <div class="shell">
+    <nav class="nav-rail" aria-label="Pages">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Check a message</a></li>
+        <li><a href="caught.html">Already caught?</a></li>
+        <li><a href="signs.html">Warning signs</a></li>
+        <li><a href="beta.html">Beta</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <main class="content" id="main">
+      <div id="page-banner" role="alert"></div>
+<section class="card">
+  <h1 class="card-title">Is this message a scam?</h1>
+  <p class="card-body">Paste an SMS, WhatsApp or email. It stays on this device: nothing is sent or saved.</p>
+  <form id="check-form">
+    <label for="message">The message</label>
+    <textarea id="message" rows="7" autocomplete="off" spellcheck="false"></textarea>
+    <div class="controls">
+      <button class="btn-primary" type="submit">Check message</button>
+      <button class="btn-secondary" type="button" id="paste">Paste</button>
+      <button class="btn-secondary" type="button" id="clear">Clear</button>
+    </div>
+  </form>
+  <p class="hint">Nothing to paste? Try:
+    <button class="btn-link" type="button" data-example="Nedbank: your account will be suspended today. Verify it here: nedbank-login.example.com">a bank warning</button>,
+    <button class="btn-link" type="button" data-example="Hi mom, this is my new number. Please send me R500">a new number</button> or
+    <button class="btn-link" type="button" data-example="Your OTP is 482913. Do not share it with anyone.">a real code</button>.</p>
+  <noscript><p class="banner banner-error">This page needs JavaScript, because the message is checked on your own device.</p></noscript>
+</section>
+<section class="card" id="answer" hidden></section>
+<section class="card">
+  <h2 class="card-title">Three questions that work without a checker</h2>
+  <ol class="guide-steps">
+    <li>Did they contact me first, and do they want something now?</li>
+    <li>Do they want a code, a password, money or a tap on a link?</li>
+    <li>What do they say when I phone them on a number I already had?</li>
+  </ol>
+  <p class="card-body">Already replied or paid? <a href="caught.html">Start here, and phone your bank first</a>.</p>
+</section>
+    </main>
+  </div>
+  <script src="js/common.js"></script>
+  <script type="module" src="js/home.js"></script>
+  <script type="module" src="js/offline.js"></script>
+</body>
+</html>

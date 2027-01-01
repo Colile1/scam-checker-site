@@ -1,0 +1,52 @@
+/* app.css - what this site adds to theme.css: the message box, the answer and small screens. Same tokens, no new colours. */
+
+a { color: var(--blue-dark); }
+a:focus-visible, button:focus-visible, textarea:focus-visible, summary:focus-visible, pre:focus-visible { outline: 2px solid var(--blue-dark); outline-offset: 2px; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 8px; top: 8px; background: var(--surface); padding: 8px; z-index: 2; }
+.app-name { color: var(--text); text-decoration: none; }
+.content { min-width: 0; }
+.content > .card, .content > div { max-width: 860px; }
+.content > #page-banner:empty { display: none; }
+h1, h2, h3 { margin: 0; }
+h3 { font-size: 14px; font-weight: 500; margin: 20px 0 8px; }
+.card h1.card-title { font-size: 22px; font-weight: 400; }
+.card-body, .hint { max-width: 78ch; }
+[hidden] { display: none !important; }
+
+label { display: block; margin: 16px 0 6px; font-weight: 500; }
+textarea { width: 100%; box-sizing: border-box; padding: 12px; font: inherit; font-size: 16px; line-height: 1.5; color: var(--text); background: var(--surface); border: 1px solid var(--text-muted); border-radius: var(--radius); resize: vertical; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+.controls button, .controls a { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+.hint .btn-link { padding: 0; font-size: inherit; color: var(--blue-dark); text-decoration: underline; }
+
+.answer { margin: 12px 0 4px; padding: 12px 16px; border: 1px solid var(--border); border-left: 4px solid var(--text-muted); font-size: 22px; line-height: 1.3; color: var(--text); }
+.answer-stop { border-left-color: var(--failed); color: var(--failed); }
+.answer-unsure { border-left-color: var(--warn); color: var(--warn); }
+.answer-note { font-size: 16px; margin: 8px 0 0; }
+#answer { scroll-margin-top: 12px; }
+#answer .card-title:focus { outline: none; }
+.sign-list { list-style: none; margin: 0; padding: 0; }
+.sign { display: grid; gap: 4px; padding: 12px 0; border-top: 1px solid var(--border-light); line-height: 1.5; }
+.sign strong { font-weight: 500; }
+.sign .because { color: var(--text-muted); font-size: 13px; overflow-wrap: anywhere; }
+.feedback { border-top: 1px solid var(--border-light); margin-top: 16px; }
+.guide-steps li, .explainer-body li { margin-bottom: 8px; line-height: 1.5; }
+.data-table th[scope="row"] { font-weight: 400; background: none; white-space: normal; }
+.data-table th { cursor: default; }
+.table-scroll { overflow-x: auto; }
+.log-view { white-space: pre-wrap; margin: 8px 0; }
+details.explainer summary { color: var(--blue-dark); min-height: 44px; box-sizing: border-box; padding-top: 12px; padding-bottom: 12px; }
+
+@media (max-width: 760px) {
+  .app-bar { padding: 0 16px; }
+  .app-bar .breadcrumb { display: none; }
+  .shell { flex-direction: column; }
+  .nav-rail { width: 100%; border-right: 0; border-bottom: 1px solid var(--border); padding: 4px 8px; }
+  .nav-rail ul { display: flex; flex-wrap: wrap; }
+  .nav-rail li a { padding: 0 10px; margin: 0; height: 44px; line-height: 44px; }
+  .content { padding: 12px; }
+  .data-table th, .data-table td { padding-left: 4px; padding-right: 4px; white-space: normal; }
+  dl.detail-list { grid-template-columns: 1fr; gap: 4px; }
+  dl.detail-list dd { margin-bottom: 12px; }
+}

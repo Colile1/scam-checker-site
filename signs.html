@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Paste a message and see whether it looks like a scam. It stays on your phone.">
+  <title>Warning signs - Scam checker</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <header class="app-bar">
+    <a class="app-name" href="index.html">Scam checker</a>
+    <span class="breadcrumb">Beta. Check a message before you act on it</span>
+  </header>
+  <div class="shell">
+    <nav class="nav-rail" aria-label="Pages">
+      <ul>
+        <li><a href="index.html">Check a message</a></li>
+        <li><a href="caught.html">Already caught?</a></li>
+        <li><a href="signs.html" class="active" aria-current="page">Warning signs</a></li>
+        <li><a href="beta.html">Beta</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <main class="content" id="main">
+      <div id="page-banner" role="alert"></div>
+<section class="card">
+  <h1 class="card-title">Warning signs</h1>
+  <p class="card-body">These are all the signs the checker looks for. A missing sign proves nothing: new scams use new words.</p>
+</section>
+<section class="card">
+  <h2 class="card-title">One of these is enough to stop</h2>
+  <ul class="sign-list" id="strong"></ul>
+</section>
+<section class="card">
+  <h2 class="card-title">Two of these together, or one in a suspicious message</h2>
+  <p class="card-body">Genuine messages can have one of them.</p>
+  <ul class="sign-list" id="others"></ul>
+</section>
+    </main>
+  </div>
+  <script src="js/common.js"></script>
+  <script type="module" src="js/signs.js"></script>
+  <script type="module" src="js/offline.js"></script>
+</body>
+</html>

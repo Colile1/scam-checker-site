@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Paste a message and see whether it looks like a scam. It stays on your phone.">
+  <title>About - Scam checker</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <header class="app-bar">
+    <a class="app-name" href="index.html">Scam checker</a>
+    <span class="breadcrumb">Beta. Check a message before you act on it</span>
+  </header>
+  <div class="shell">
+    <nav class="nav-rail" aria-label="Pages">
+      <ul>
+        <li><a href="index.html">Check a message</a></li>
+        <li><a href="caught.html">Already caught?</a></li>
+        <li><a href="signs.html">Warning signs</a></li>
+        <li><a href="beta.html">Beta</a></li>
+        <li><a href="about.html" class="active" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+    <main class="content" id="main">
+      <div id="page-banner" role="alert"></div>
+<section class="card">
+  <h1 class="card-title">About the checker</h1>
+  <div class="prose">
+    <p>The checker looks for known warning signs, such as a request for a code or a link that is not the bank's. It also compares the words with thousands of real messages. Several signs, or one serious sign, give "Looks like a scam or spam".</p>
+    <p>It cannot phone anybody, open links or look up senders. It can be wrong in both directions. Use it as a second opinion, never as proof.</p>
+  </div>
+</section>
+<section class="card">
+  <h2 class="card-title">How often is it right?</h2>
+  <p class="verdict" id="summary">Loading the results.</p>
+  <p class="card-body">Counted on messages that were kept apart while it was built.</p>
+  <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Messages</th><th scope="col">Looks like a scam</th><th scope="col">Not sure</th><th scope="col">No warning signs</th></tr></thead><tbody id="results"></tbody></table></div>
+  <details class="explainer"><summary>What these numbers do not show</summary><div class="explainer-body">
+    <p>That is a small number of South African scams. Most are about bank accounts. Those with a date are from 2017 to 2023. Newer tricks may do better against it.</p>
+    <p>People also report genuine notices as fraud. The South African ones were sorted by hand by one reader, before seeing the answers. The ones from other countries were not sorted, so many of those "missed" ones are not scams.</p>
+    <p>The normal messages come from Nigeria, because no open collection of normal South African messages was found.</p>
+    <p>The researchers removed most links from their collection, so the checks on links were tested on invented examples only.</p>
+    <p>Messages mostly in other languages than English get "Not sure".</p>
+  </div></details>
+</section>
+<section class="card">
+  <h2 class="card-title">Your privacy</h2>
+  <div class="prose">
+    <p>The message is checked by your own browser. It is not sent, and not saved. The page itself forbids your browser to send anything to another site. Once the page has loaded, you can switch off the internet and it still works.</p>
+    <p>If you tell the checker what a message really was, your browser keeps a count. You can see and delete it on the <a href="beta.html">Beta page</a>.</p>
+    <p>There are no cookies, adverts or visitor statistics. GitHub hosts the site and, like every host, sees the internet address of visitors.</p>
+  </div>
+</section>
+<section class="card">
+  <h2 class="card-title">Sources</h2>
+  <ul class="plain-list">
+    <li><a href="https://doi.org/10.1145/3730567.3764431" rel="noreferrer">Fishing for Smishing</a> by Agarwal, Papasavva, Suarez-Tangil and Vasek, IMC 2025. Reports of fraud messages, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a>. Changed here into weights for single words and pairs.</li>
+    <li><a href="https://archive.ics.uci.edu/dataset/228/sms+spam+collection" rel="noreferrer">SMS Spam Collection</a> by Almeida and Gómez Hidalgo. Older adverts and normal messages.</li>
+    <li><a href="https://github.com/AbayomiAlli/SMS-Spam-Dataset" rel="noreferrer">ExAIS SMS</a> by Abayomi-Alli and others. Normal messages from Nigeria, used for testing only.</li>
+  </ul>
+  <p class="hint">Made by Colile Sibanda. <span id="version"></span></p>
+</section>
+    </main>
+  </div>
+  <script src="js/common.js"></script>
+  <script type="module" src="js/about.js"></script>
+  <script type="module" src="js/offline.js"></script>
+</body>
+</html>

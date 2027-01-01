@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Paste a message and see whether it looks like a scam. It stays on your phone.">
+  <title>Beta - Scam checker</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <header class="app-bar">
+    <a class="app-name" href="index.html">Scam checker</a>
+    <span class="breadcrumb">Beta. Check a message before you act on it</span>
+  </header>
+  <div class="shell">
+    <nav class="nav-rail" aria-label="Pages">
+      <ul>
+        <li><a href="index.html">Check a message</a></li>
+        <li><a href="caught.html">Already caught?</a></li>
+        <li><a href="signs.html">Warning signs</a></li>
+        <li><a href="beta.html" class="active" aria-current="page">Beta</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <main class="content" id="main">
+      <div id="page-banner" role="alert"></div>
+<section class="card">
+  <h1 class="card-title">Help test the checker</h1>
+  <p class="card-body">This is a beta: a first version for people who want to find its mistakes. You can help in three steps.</p>
+  <ol class="guide-steps">
+    <li>Check messages you already know the truth about, scams and genuine ones.</li>
+    <li>Under each answer, tap what the message really was.</li>
+    <li>After about a week, send the report below to the person who invited you.</li>
+  </ol>
+  <p class="card-body">The most useful finds: a real scam with "No warning signs found", and a genuine message called a scam.</p>
+</section>
+<section class="card">
+  <h2 class="card-title">Your counts</h2>
+  <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">The checker said</th><th scope="col">It was a scam</th><th scope="col">It was genuine</th></tr></thead><tbody id="counts"></tbody></table></div>
+  <h3>Your report</h3>
+  <p class="card-body">This is everything in it. No message, name or number is included.</p>
+  <pre class="log-view" id="report" tabindex="0" aria-label="Your report"></pre>
+  <div class="controls">
+    <button class="btn-primary" type="button" id="copy">Copy report</button>
+    <a class="btn-secondary" id="issue" href="https://github.com/Colile1/scam-checker-site/issues/new" rel="noreferrer">Report on GitHub</a>
+    <button class="btn-secondary" type="button" id="forget">Delete my counts</button>
+  </div>
+  <p class="hint" id="status" role="status"></p>
+  <p class="hint">GitHub needs an account, and what you post there is public. Never post a message with somebody's name or number in it.</p>
+</section>
+    </main>
+  </div>
+  <script src="js/common.js"></script>
+  <script type="module" src="js/beta.js"></script>
+  <script type="module" src="js/offline.js"></script>
+</body>
+</html>
