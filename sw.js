@@ -3,7 +3,7 @@
  * Purpose: Serve the site from the device. VERSION and FILES are filled in by tools/build_site.py.
  * Author: Colile
  */
-const VERSION = "0.2-7cd82caa";
+const VERSION = "0.2-47196b78";
 const FILES = ["./", "about.html", "beta.html", "caught.html", "css/app.css", "css/theme.css", "data/model.json", "data/results.json", "data/rules.json", "icons/icon-192.png", "icons/icon-512.png", "index.html", "js/about.js", "js/answer.js", "js/beta.js", "js/checker/check.js", "js/checker/rules.js", "js/checker/signs.js", "js/checker/sites.js", "js/checker/text.js", "js/common.js", "js/feedback.js", "js/home.js", "js/load.js", "js/offline.js", "js/signs.js", "manifest.webmanifest", "signs.html", "data/version.json"];
 const PREFIX = "scam-checker-";
 

@@ -4,6 +4,8 @@
  * Author: Colile
  */
 
+const ENDINGS = /[.,)!?;:']+$/;
+
 /** Purpose: undo tricks with letters. Inputs: rules, text. Output: {clean, mixed}; mixed is true when a word mixes alphabets. */
 export function normal(rules, text) {
   let clean = text.normalize("NFKC").replace(rules.hidden, "").replace(/\r\n?/g, "\n").replace(/[\u2018\u2019]/g, "'").replace(rules.spaces, " ");
@@ -20,7 +22,10 @@ export function mask(rules, text) {
 }
 
 /** Purpose: list the links as written, without a full stop or bracket at the end. Inputs: rules, text. Output: array of strings. */
-export const links = (rules, text) => Array.from(text.matchAll(rules.link), (found) => found[0].replace(/[.,)!?;:']+$/, ""));
+export const links = (rules, text) => Array.from(text.matchAll(rules.link), (found) => found[0].replace(ENDINGS, ""));
+
+/** Purpose: put "(link)" in the place of each link, so that words inside an address do not count as words. Inputs: rules, text. Output: string. */
+export const withoutLinks = (rules, text) => text.replace(rules.link, (found) => ` (link) ${found.match(ENDINGS)?.[0] ?? ""}`);
 
 /** Purpose: is there a link, or words such as "click here" that held one before it was copied? Inputs: rules, text. Output: boolean. */
 export const hasLink = (rules, text) => links(rules, text).length > 0 || rules.pointer.test(text);
